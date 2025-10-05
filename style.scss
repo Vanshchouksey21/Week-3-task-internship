@@ -1,0 +1,108 @@
+
+$primary-gradient: linear-gradient(-45deg, #ff6a00, #ff416c, #8e2de2, #2575fc);
+
+
+
+
+$btn-bg: #ff4b2b;
+$btn-hover: #f73f61;
+$text-color: #fff;
+$container-bg: rgba(0, 0, 0, 0.6);
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
+  background: $primary-gradient;
+    background-size: 400% 400%;
+  color: $text-color;
+  text-align: center;
+  animation: bgc 12s ease infinite;
+
+
+
+
+  .container {
+    margin: 0 50px;
+    background: $container-bg;
+    padding: 40px 60px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+
+     .name-input {
+            padding: 10px 15px;
+            border-radius: 8px;
+            border: none;
+            font-size: 1rem;
+            margin-bottom: 20px;
+            margin-right: 20px;
+            width: 80%;
+            max-width: 300px;
+        }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .start-btn {
+      padding: 12px 30px;
+      font-size: 1rem;
+      color: $text-color;
+      background-color: $btn-bg;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+
+      &:hover {
+        background-color: $btn-hover;
+        transform: scale(1.05);
+      }
+    }
+  }
+}
+
+
+  @keyframes bgc {
+    0%{
+      background-position: 0%  50%;
+    }
+    50%{
+      background-position: 100%  50%;
+    }
+    100%{
+      background-position: 0%   50% ;  }
+    
+  }
+
+@media (max-width: 500px) {
+  body {
+    .container {
+      padding: 30px 20px;
+
+      h1 {
+        font-size: 2rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+    }
+  }
+}

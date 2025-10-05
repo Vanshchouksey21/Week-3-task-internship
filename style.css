@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(-45deg, #ff6a00, #ff416c, #8e2de2, #2575fc);
+  background-size: 400% 400%;
+  color: #fff;
+  text-align: center;
+  animation: bgc 12s ease infinite;
+}
+body .container {
+  margin: 0 50px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px 60px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+body .container .name-input {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  margin-right: 20px;
+  width: 80%;
+  max-width: 300px;
+}
+body .container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+body .container p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+body .container .start-btn {
+  padding: 12px 30px;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #ff4b2b;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+body .container .start-btn:hover {
+  background-color: #f73f61;
+  transform: scale(1.05);
+}
+
+@keyframes bgc {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+@media (max-width: 500px) {
+  body .container {
+    padding: 30px 20px;
+  }
+  body .container h1 {
+    font-size: 2rem;
+  }
+  body .container p {
+    font-size: 1rem;
+  }
+}/*# sourceMappingURL=style.css.map */

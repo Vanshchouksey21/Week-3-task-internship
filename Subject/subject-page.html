@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subject Selection</title>
+  <link rel="stylesheet" href="./SubjectCss.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <a href="../index.html">⬅ Back</a>
+    <h1>Welcome, <span id="usernameDisplay">User</span>!</h1>
+    <p>Select a subject to start the quiz</p>
+  </header>
+
+  <!-- Subject Cards -->
+  <div class="subject-container">
+    <div class="card" onclick="selectSubject('HTML')">
+      <h2>HTML</h2>
+      <p>Test your knowledge of web structure and elements.</p>
+      <button>Start HTML Quiz</button>
+    </div>
+
+    <div class="card" onclick="selectSubject('CSS')">
+      <h2>CSS</h2>
+      <p>Show your skills with styles, layouts, and animations.</p>
+      <button>Start CSS Quiz</button>
+    </div>
+
+    <div class="card" onclick="selectSubject('JavaScript')">
+      <h2>JavaScript</h2>
+      <p>Challenge your logic and programming knowledge.</p>
+      <button>Start JavaScript Quiz</button>
+    </div>
+  </div>
+
+  <script src="./SelectSubject.js"></script>
+</body>
+</html>

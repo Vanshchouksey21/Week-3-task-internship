@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(-45deg, #ff6a00, #ff416c, #8e2de2, #2575fc);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Header */
+header {
+  width: 100%;
+  padding: 25px 20px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.5);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    float: left;
+    margin-left: 20px;
+    font-size: 1.1rem;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 2rem;
+    margin-bottom: 5px;
+  }
+
+  p {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.8);
+  }
+}
+
+/* Subject Container */
+.subject-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  padding: 50px 20px;
+  width: 100%;
+  max-width: 1000px;
+}
+
+/* Cards */
+.card {
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.3);
+
+  &:hover {
+    transform: translateY(-10px);
+    background: rgba(255,255,255,0.2);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.4);
+  }
+
+  h2 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+  }
+
+  p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+
+  button {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 50px;
+    background: #ff4b2b;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+
+    &:hover {
+      background: #ff416c;
+      transform: scale(1.05);
+    }
+  }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  header a {
+    font-size: 1rem;
+  }
+
+  .card h2 {
+    font-size: 1.3rem;
+  }
+
+  .card p {
+    font-size: 0.9rem;
+  }
+
+  .card button {
+    width: 100%;
+  }
+}

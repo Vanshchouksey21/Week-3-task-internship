@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #6a11cb, #2575fc);
+  background-size: 400% 400%;
+  animation: bgc 12s ease infinite;
+  color: #fff;
+  min-height: 100vh;
+  padding: 20px;
+
+  @keyframes bgc {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.table-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+
+  table {
+    border-collapse: collapse;
+    width: 80%;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+
+    th, td {
+      padding: 15px;
+      text-align: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    th {
+      background: rgba(255, 255, 255, 0.2);
+      font-weight: bold;
+    }
+  }
+}
+
+a#backBtn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 10px 25px;
+  background: #ff4b2b;
+  color: #fff;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+
+  &:hover {
+    background: #f73f61;
+    transform: scale(1.05);
+  }
+}
+
+@media (max-width: 600px) {
+  .table-container {
+    table {
+      width: 95%;
+      font-size: 0.9rem;
+
+      th, td {
+        padding: 10px;
+      }
+    }
+  }
+
+  a#backBtn {
+    padding: 8px 18px;
+    font-size: 0.9rem;
+  }
+}
